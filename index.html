@@ -103,6 +103,43 @@ body {
 .field-input:focus::placeholder { color: #555; }
 .form-note { font-size: 11px; color: #444; margin-bottom: 22px; line-height: 1.6; }
 .form-note span { color: #666; }
+@media(max-width: 700px){
+ body{padding:0;justify-content:flex-start;background:#0f0f0f}
+ #bnbu-wrap{--edge:clamp(18px,5.5vw,32px);min-height:100vh;min-height:100dvh;overflow:clip;align-items:stretch}
+ .bnbu-logo-area{position:absolute;top:calc(14px + env(safe-area-inset-top));left:var(--edge)}
+ .bnbu-logo-img{width:58px;height:58px}
+ .bnbu-progress-wrap{max-width:none;margin:0;padding:calc(25px + env(safe-area-inset-top)) var(--edge) 30px calc(var(--edge) + 78px)}
+ .bnbu-progress-label{color:#d1c9bb;font-size:13px}
+ .bnbu-progress-track{height:4px;background:#38342c}
+ .bnbu-stage,.form-screen,.exit-screen,.final-screen{flex:1 0 auto;max-width:none;min-height:0}
+ .bnbu-card,.form-screen,.exit-screen,.final-screen{border:0;padding:24px var(--edge) calc(20px + env(safe-area-inset-bottom));overflow-wrap:anywhere}
+ .bnbu-card:not(.active){display:none}
+ .bnbu-card.active,.form-screen.visible,.exit-screen.visible,.final-screen.visible{display:flex;flex-direction:column}
+ .exit-screen.visible,.final-screen.visible{justify-content:center}
+ .bnbu-card.active{justify-content:center}
+ .card-eyebrow,.stat-category,.field-label,.final-detail{font-size:13px;opacity:1;letter-spacing:1.7px}
+ .card-headline,.form-title,.final-title,.exit-title{font-size:clamp(34px,10vw,46px);line-height:1.08;letter-spacing:.2px;text-wrap:balance;margin-bottom:16px}
+ .card-subhead{font-size:18px;line-height:1.4;letter-spacing:.25px}
+ .card-divider,.form-divider{background:#39352f}
+ .card-body,.stat-text,.wealth-callout .stat-text,.three-part-desc,.exit-body,.final-body,.card-question{font-size:18px;line-height:1.55;color:#dbd6ce}
+ .card-body strong,.stat-text strong{color:#fff}
+ .three-part-verb{font-size:24px}
+ .three-part-desc{display:block}
+ .btn-row,.card-bridge{margin: auto 0 0;padding-top:12px}
+ .card-eyebrow{margin-top:auto}
+ .card-bridge,.btn-apply,.btn-continue,.btn-leave,.btn-return{width:100%;min-height:52px;font-size:16px;line-height:1.35;letter-spacing:.6px;border-radius:8px;padding:14px;font-weight:700}
+ .card-bridge,.btn-apply{background:#cea956;color:#100e09;justify-content:center;letter-spacing:0}
+ .btn-leave,.btn-return{color:#cbc4ba}
+ .form-screen.visible{padding-top:calc(30px + env(safe-area-inset-top))}
+ .field-input{font-size:17px;min-height:52px;padding:12px;border:1px solid #59544d;border-radius:7px}
+ .field-input::placeholder,.field-input:focus::placeholder{color:#a39c92}
+ .form-subhead,.form-note,.form-note span,.field-group>div,.field-label span,.form-screen>label{color:#c6bfb5!important;font-size:16px!important;line-height:1.5;letter-spacing:0}
+ .field-label span,.field-group>div{font-size:14px!important}
+ .form-screen>label{display:flex!important;gap:12px}
+ #f-marketing{flex:none;width:23px;height:23px;accent-color:#cea956}
+ #form-error{font-size:16px}
+}
+@media(max-width:700px){.mobile-break{display:block;height:16px}.card-body br+br,.form-note br+br,.form-subhead br+br{display:block;content:"";margin-top:16px}.stat-block,.three-part-item{margin-bottom:22px}}
 </style>
 </head>
 <body>
@@ -126,7 +163,7 @@ body {
       <div class="card-headline">Build &amp; Boss Up Network (BNBU)</div>
       <div class="card-subhead">Forward Movement Toward Self-Determination</div>
       <div class="card-divider"></div>
-      <div class="card-body">Build and Boss Up Network is a collective alliance of entrepreneurs, business owners, professionals, activists and visionaries organized around one purpose: <span class="gold">Black Self-Determination.</span></div>
+      <div class="card-body">Build and Boss Up Network is a collective alliance of entrepreneurs, business owners, professionals, activists and visionaries organized around one purpose: <span class="mobile-break"></span><span class="gold">Black Self-Determination.</span></div>
       <button class="card-bridge" onclick="advance()">What is Black Self-Determination? <span class="arrow">→</span></button>
     </div>
 
@@ -135,7 +172,7 @@ body {
       <div class="card-eyebrow">A View From Above</div>
       <div class="card-headline">The State of Our Community</div>
       <div class="card-divider"></div>
-      <div class="card-body">We cannot deny the progress that has been made. But the data tells an undeniable truth: across every major area of life, Black people in America still face a systemic and documented condition of harm.
+      <div class="card-body">We cannot deny the progress that has been made. <span class="mobile-break"></span>But the data tells an undeniable truth: across every major area of life, Black people in America still face a systemic and documented condition of harm.
 
       <div class="stat-block">
         <div class="stat-category">In Health</div>
@@ -174,7 +211,7 @@ body {
 
       <div class="wealth-callout">
         <div class="stat-category" style="margin-bottom:6px;">But nowhere is this more pronounced than in the Wealth Gap</div>
-        <div class="stat-text">The wealth gap is the single most accurate measure of where power actually lives. Black Americans hold just <span class="gold"><strong>3.4% of total U.S. wealth</strong></span> while comprising nearly 14% of the population. That gap is not shrinking. It is growing.<br><br>This is not a coincidence. <strong>This is a condition. And conditions can be changed.</strong></div>
+        <div class="stat-text">The wealth gap is the single most accurate measure of where power actually lives. <span class="mobile-break"></span>Black Americans hold just <span class="gold"><strong>3.4% of total U.S. wealth</strong></span> while comprising nearly 14% of the population. <span class="mobile-break"></span>That gap is not shrinking. It is growing.<br><br>This is not a coincidence. <strong>This is a condition. And conditions can be changed.</strong></div>
       </div>
       </div>
 
@@ -213,7 +250,7 @@ body {
       <div class="card-eyebrow">The Foundation</div>
       <div class="card-headline">The Foundation is Economic Empowerment</div>
       <div class="card-divider"></div>
-      <div class="card-body"><span class="gold">We believe</span> having a strong economic position is the foundation of self-determination. This means having the ability to build, own, and direct the institutions that shape our collective well-being.<br><br><span class="gold">We are not</span> Black capitalists. Economic empowerment is not measured by personal success — because <span class="gold">true Black wealth is not based on individual achievement.</span></div>
+      <div class="card-body"><span class="gold">We believe</span> having a strong economic position is the foundation of self-determination. <span class="mobile-break"></span>This means having the ability to build, own, and direct the institutions that shape our collective well-being.<br><br><span class="gold">We are not</span> Black capitalists. <span class="mobile-break"></span>Economic empowerment is not measured by personal success — because <span class="gold">true Black wealth is not based on individual achievement.</span></div>
       <button class="card-bridge" onclick="advance()">What is True Black Wealth? <span class="arrow">→</span></button>
     </div>
 
@@ -222,7 +259,7 @@ body {
       <div class="card-eyebrow">The Definition</div>
       <div class="card-headline">Black Wealth is Collective Black Ownership</div>
       <div class="card-divider"></div>
-      <div class="card-body">We define Black wealth not as an individual achievement but as <span class="gold">collective ownership within communities where we are predominant.</span> This means businesses, property, schools, health infrastructure, and other systems that provide for daily life — controlled by us and held accountable to our best interest.<br><br>Without that level of ownership and coordination, resources remain external — leaving us dependent on outside systems to meet our needs. Influence remains limited — leaving us with little control over decisions that impact our communities. And our condition remains unchanged — despite our continued contribution to broader economic growth.</div>
+      <div class="card-body">We define Black wealth not as an individual achievement but as <span class="gold">collective ownership within communities where we are predominant.</span> <span class="mobile-break"></span>This means businesses, property, schools, health infrastructure, and other systems that provide for daily life — controlled by us and held accountable to our best interest.<br><br>Without that level of ownership and coordination, resources remain external — leaving us dependent on outside systems to meet our needs. <span class="mobile-break"></span>Influence remains limited — leaving us with little control over decisions that impact our communities. <span class="mobile-break"></span>And our condition remains unchanged — despite our continued contribution to broader economic growth.</div>
       <div class="btn-row">
         <button class="btn-continue" onclick="advance()">I Agree — Continue</button>
         <button class="btn-leave" onclick="leave()">Leave</button>
@@ -234,7 +271,7 @@ body {
       <div class="card-eyebrow">The Blueprint</div>
       <div class="card-headline">A Practical Approach to Self Sufficiency</div>
       <div class="card-divider"></div>
-      <div class="card-body">This kind of wealth can be practically and gradually built — block by block, village by village, community by community. <span class="gold">We are not</span> dreamers. <span class="gold">We are builders with a blueprint and the discipline to execute it.</span><br><br>That blueprint works in 3 parts:<div class="three-part"><div class="three-part-item"><span class="three-part-verb">Create</span><span class="three-part-desc">Develop profitable, sustainable Black-owned businesses and institutions empowered to be both successful and community-centered.</span></div><div class="three-part-item"><span class="three-part-verb">Connect</span><span class="three-part-desc">Unite those businesses into a collective network where they support, sustain, and strengthen one another.</span></div><div class="three-part-item"><span class="three-part-verb">Build</span><span class="three-part-desc">Pool our resources to increase ownership and control of institutions in 5 key areas: <strong>Economic, Education, Housing, Health, and Governance.</strong></span></div></div></div>
+      <div class="card-body">This kind of wealth can be practically and gradually built — block by block, village by village, community by community. <span class="mobile-break"></span><span class="gold">We are not</span> dreamers. <span class="gold">We are builders with a blueprint and the discipline to execute it.</span><br><br>That blueprint works in 3 parts:<div class="three-part"><div class="three-part-item"><span class="three-part-verb">Create</span><span class="three-part-desc">Develop profitable, sustainable Black-owned businesses and institutions empowered to be both successful and community-centered.</span></div><div class="three-part-item"><span class="three-part-verb">Connect</span><span class="three-part-desc">Unite those businesses into a collective network where they support, sustain, and strengthen one another.</span></div><div class="three-part-item"><span class="three-part-verb">Build</span><span class="three-part-desc">Pool our resources to increase ownership and control of institutions in 5 key areas: <strong>Economic, Education, Housing, Health, and Governance.</strong></span></div></div></div>
       <div class="btn-row">
         <button class="btn-continue" onclick="advance()">I Agree — Continue</button>
         <button class="btn-leave" onclick="leave()">Leave</button>
@@ -246,7 +283,7 @@ body {
       <div class="card-eyebrow">What Happens Next</div>
       <div class="card-headline">Here's How You Step In.</div>
       <div class="card-divider"></div>
-      <div class="card-body">Every <strong>Sunday at 6pm Central</strong>, we hold a virtual Leadership Summit. Fill out the form below to request access.<br><br><span class="gold">This is where the work begins.</span></div>
+      <div class="card-body">Every <strong>Sunday at 6pm Central</strong>, we hold a virtual Leadership Summit. <span class="mobile-break"></span>Fill out the form below to request access.<br><br><span class="gold">This is where the work begins.</span></div>
       <div class="btn-row"><button class="btn-apply" onclick="showForm()">Apply to Join</button></div>
     </div>
 
@@ -258,7 +295,7 @@ body {
     <div class="card-eyebrow">Almost There</div>
     <div class="form-title">Tell Us About Yourself</div>
     <div class="form-divider"></div>
-    <div class="form-subhead">This helps us connect you with the right people in the network. BNBU uses Supabase to store applications for review. If you opt in, we may use Kit to send email updates.</div>
+    <div class="form-subhead">This helps us connect you with the right people in the network. <span class="mobile-break"></span>BNBU uses Supabase to store applications for review. <span class="mobile-break"></span>If you opt in, we may use Kit to send email updates.</div>
 
     <div class="field-group">
       <label class="field-label" for="f-name">Name / Nickname</label>
@@ -289,7 +326,7 @@ body {
     <label style="display:block;color:#ccc;font-size:14px;margin:16px 0"><input type="checkbox" id="f-marketing"> Email me BNBU updates, business resources and invitations. Optional. Unsubscribe anytime.</label>
     <input hidden tabindex="-1" autocomplete="off" id="f-website">
     <div role="alert" style="color:#ffb899" id="form-error"></div>
-    <p class="form-note"><span>Sunday Leadership Summits are held at 6pm Central.</span> Once your application is reviewed and approved, you will receive a meeting link by email.</p>
+    <p class="form-note"><span>Sunday Leadership Summits are held at 6pm Central.</span> <span class="mobile-break"></span>Once your application is reviewed and approved, you will receive a meeting link by email.</p>
 
     <div class="btn-row">
       <button class="btn-continue" onclick="submitForm()">Submit Application</button>
@@ -320,6 +357,8 @@ body {
   let current = 1;
   const total = 8;
   function advance() {
+    if (matchMedia("(max-width: 700px)").matches) window.scrollTo(0,0);
+
     if (current >= total) { finish(); return; }
     const cur = document.getElementById('card-' + current);
     const next = document.getElementById('card-' + (current + 1));
@@ -337,18 +376,24 @@ body {
     document.getElementById('progress-label').textContent = 'Step ' + current + ' of ' + total;
   }
   function leave() {
+    if (matchMedia("(max-width: 700px)").matches) window.scrollTo(0,0);
+
     document.getElementById('card-stage').style.display = 'none';
     document.getElementById('progress-wrap').style.display = 'none';
     document.getElementById('logo-area').style.display = 'none';
     document.getElementById('exit-screen').classList.add('visible');
   }
   function showForm() {
+    if (matchMedia("(max-width: 700px)").matches) window.scrollTo(0,0);
+
     document.getElementById('card-stage').style.display = 'none';
     document.getElementById('progress-wrap').style.display = 'none';
     document.getElementById('logo-area').style.display = 'none';
     document.getElementById('form-screen').classList.add('visible');
   }
   function goBack() {
+    if (matchMedia("(max-width: 700px)").matches) window.scrollTo(0,0);
+
     document.getElementById('form-screen').classList.remove('visible');
     document.getElementById('logo-area').style.display = '';
     document.getElementById('progress-wrap').style.display = '';
@@ -359,7 +404,9 @@ body {
     c8.classList.remove('enter-right','exit-left');
     c8.classList.add('active');
   }
-  function finish() { showForm(); }
+  function finish() {
+    if (matchMedia("(max-width: 700px)").matches) window.scrollTo(0,0);
+ showForm(); }
   async function submitForm() {
     const el = id => document.getElementById(id);
     const error = el('form-error');
@@ -399,6 +446,8 @@ body {
     }
   }
   function returnToStart() {
+    if (matchMedia("(max-width: 700px)").matches) window.scrollTo(0,0);
+
     document.getElementById('exit-screen').classList.remove('visible');
     document.getElementById('final-screen').classList.remove('visible');
     document.getElementById('form-screen').classList.remove('visible');
